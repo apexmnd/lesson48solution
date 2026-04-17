@@ -1,0 +1,1 @@
+bool search_binary(int array[], int size, int value);
